@@ -15,7 +15,7 @@ const products = [
     { id: 13, name: "Soft Blush", category: "makeup", price: 50, image: "images/products/makeup-05.jpg" },
     { id: 14, name: "Perfect Concealer", category: "makeup", price: 60, image: "images/products/makeup-06.jpg" },
     { id: 15, name: "Lip Gloss", category: "makeup", price: 40, image: "images/products/makeup-07.jpg" },
-    { id: 16, name: "Fenty Beauty Highlighter", category: "makeup", price: 110, image: "images/products/makeup-08.jpeg" },
+    { id: 16, name: "Fenty Beauty Highlighter", category: "makeup", price: 110, image: "images/products/makeup-08.jpg" },
 
     { id: 17, name: "Hydrating Face Cream", category: "skincare", price: 75, image: "images/products/skincare-01.jpg" },
     { id: 18, name: "Vitamin C Serum", category: "skincare", price: 95, image: "images/products/skincare-02.jpg" },
