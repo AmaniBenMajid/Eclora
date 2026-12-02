@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ÉCLORA | Beauty & Cosmetics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="main-header">
+
+        <a href="#home" class="logo">
+            ÉCLORA<span>.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="#home">Accueil</a>
+            <a href="#categories">Catégories</a>
+            <a href="#products">Produits</a>
+            <a href="#about">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-icons">
+
+            <button id="wishlist-open" class="header-button">
+                ♡ Favoris
+                (<span id="wishlist-count">0</span>)
+            </button>
+
+            <button id="cart-open" class="header-button cart-button">
+                🛍 Panier
+                (<span id="cart-count">0</span>)
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-small">BEAUTY IS AN ART</p>
+
+            <h1>
+                Discover Your
+                <span>Beauty</span>
+            </h1>
+
+            <p class="hero-description">
+                Découvrez notre sélection exclusive de produits
+                de beauté et de soins.
+            </p>
+
+            <a href="#products" class="main-button">
+                Découvrir la collection
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="images/hero/hero-eclora.png"
+                alt="Collection beauté ÉCLORA"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section class="section categories-section" id="categories">
+
+        <div class="section-heading">
+
+            <p class="small-title">EXPLORE OUR WORLD</p>
+
+            <h2>Nos Catégories</h2>
+
+            <p>
+                Tout ce dont vous avez besoin pour révéler votre beauté.
+            </p>
+
+        </div>
+
+        <div class="categories-container" id="categories-container">
+
+            <div class="category-card" data-category="perfume">
+
+                <img src="images/categories/perfumes.jpg" alt="Parfums">
+
+                <h3>Parfums</h3>
+
+                <button class="category-button" data-category="perfume">
+                    Découvrir
+                </button>
+
+            </div>
+
+
+            <div class="category-card" data-category="makeup">
+
+                <img src="images/categories/makeup.jpg" alt="Maquillage">
+
+                <h3>Maquillage</h3>
+
+                <button class="category-button" data-category="makeup">
+                    Découvrir
+                </button>
+
+            </div>
+
+
+            <div class="category-card" data-category="skincare">
+
+                <img src="images/categories/skincare.jpg" alt="Soins du visage">
+
+                <h3>Soins du visage</h3>
+
+                <button class="category-button" data-category="skincare">
+                    Découvrir
+                </button>
+
+            </div>
+
+
+            <div class="category-card" data-category="haircare">
+
+                <img src="images/categories/haircare.jpg" alt="Soins des cheveux">
+
+                <h3>Soins des cheveux</h3>
+
+                <button class="category-button" data-category="haircare">
+                    Découvrir
+                </button>
+
+            </div>
+
+
+            <div class="category-card" data-category="bodycare">
+
+                <img src="images/categories/bodycare.jpg" alt="Soins du corps">
+
+                <h3>Soins du corps</h3>
+
+                <button class="category-button" data-category="bodycare">
+                    Découvrir
+                </button>
+
+            </div>
+
+
+            <div class="category-card" data-category="giftset">
+
+                <img src="images/categories/giftsets.jpg" alt="Coffrets cadeaux">
+
+                <h3>Coffrets cadeaux</h3>
+
+                <button class="category-button" data-category="giftset">
+                    Découvrir
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="section products-section" id="products">
+
+        <div class="section-heading">
+
+            <p class="small-title">OUR SELECTION</p>
+
+            <h2>Nos Produits</h2>
+
+            <p>
+                Découvrez notre collection exclusive.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTERS -->
+
+        <div class="filters">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Rechercher un produit..."
+            >
+
+
+            <select id="category-filter">
+
+                <option value="All">Toutes les catégories</option>
+
+                <option value="perfume">Parfums</option>
+
+                <option value="makeup">Maquillage</option>
+
+                <option value="skincare">Soins du visage</option>
+
+                <option value="haircare">Soins des cheveux</option>
+
+                <option value="bodycare">Soins du corps</option>
+
+                <option value="giftset">Coffrets cadeaux</option>
+
+            </select>
+
+
+            <select id="sort-filter">
+
+                <option value="default">Trier par</option>
+
+                <option value="price-asc">Prix croissant</option>
+
+                <option value="price-desc">Prix décroissant</option>
+
+                <option value="name-asc">Nom A-Z</option>
+
+                <option value="name-desc">Nom Z-A</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCTS WILL BE DISPLAYED BY JAVASCRIPT -->
+
+        <div class="products-container" id="products-container">
+
+            <!-- JavaScript displays the 40 products here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <p class="small-title">THE ÉCLORA EXPERIENCE</p>
+
+            <h2>Beauty, Elegance & Confidence</h2>
+
+            <p>
+                ÉCLORA vous propose une sélection de produits de beauté,
+                de parfums et de soins pour accompagner votre quotidien
+                avec élégance.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter" id="contact">
+
+        <p class="small-title">STAY CONNECTED</p>
+
+        <h2>Join the ÉCLORA World</h2>
+
+        <p>
+            Recevez nos nouveautés et nos offres exclusives.
+        </p>
+
+        <form id="newsletter-form">
+
+            <input
+                type="email"
+                id="newsletter-email"
+                placeholder="Votre adresse e-mail"
+                required
+            >
+
+            <button type="submit">
+                S'inscrire
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            ÉCLORA<span>.</span>
+        </div>
+
+        <p>Beauty is an art. Elegance is a choice.</p>
+
+        <div class="footer-links">
+
+            <a href="#home">Accueil</a>
+
+            <a href="#categories">Catégories</a>
+
+            <a href="#products">Produits</a>
+
+            <a href="#about">À propos</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 ÉCLORA. Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= OVERLAY ================= -->
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- ================= CART DRAWER ================= -->
+
+    <aside class="cart-drawer" id="cart-drawer">
+
+        <div class="cart-header">
+
+            <div>
+                <p class="small-title">YOUR SELECTION</p>
+                <h2>Mon Panier</h2>
+            </div>
+
+            <button id="close-cart" class="close-cart">
+                ✕
+            </button>
+
+        </div>
+
+
+        <!-- CART PRODUCTS -->
+
+        <div id="cart-items">
+
+            <!-- Cart products will be displayed by JavaScript -->
+
+        </div>
+
+
+        <!-- CART FOOTER -->
+
+        <div class="cart-footer">
+
+            <div class="cart-total-line">
+
+                <h3>Total :</h3>
+
+                <h3>
+                    <span id="cart-total">0</span> DT
+                </h3>
+
+            </div>
+
+            <button id="checkout-button">
+                Passer commande
+            </button>
+
+            <button id="clear-cart">
+                Vider le panier
+            </button>
+
+            <button id="continue-shopping">
+                Continuer mes achats
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= CHECKOUT SECTION ================= -->
+
+    <div class="checkout-overlay" id="checkout-overlay">
+
+        <div class="checkout-box">
+
+            <div class="checkout-header">
+
+                <h2>Finaliser ma commande</h2>
+
+                <button id="close-checkout">
+                    ✕
+                </button>
+
+            </div>
+
+
+            <form id="checkout-form">
+
+                <div class="form-group">
+
+                    <label for="customer-name">
+                        Nom complet
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Votre nom complet"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-email">
+                        Adresse e-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        placeholder="Votre adresse e-mail"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-phone">
+                        Numéro de téléphone
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Votre numéro de téléphone"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="customer-address">
+                        Adresse de livraison
+                    </label>
+
+                    <textarea
+                        id="customer-address"
+                        placeholder="Votre adresse complète"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="payment-method">
+                        Mode de paiement
+                    </label>
+
+                    <select id="payment-method" required>
+
+                        <option value="">
+                            Choisir un mode de paiement
+                        </option>
+
+                        <option value="cash">
+                            Paiement à la livraison
+                        </option>
+
+                        <option value="card">
+                            Carte bancaire
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="submit" id="confirm-order">
+                    Confirmer la commande
+                </button>
+
+                <p id="checkout-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
