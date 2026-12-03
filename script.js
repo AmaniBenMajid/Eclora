@@ -10,8 +10,8 @@ const products = [
 
     { id: 9, name: "Matte Foundation", category: "makeup", price: 85, image: "images/products/makeup-01.jpg" },
     { id: 10, name: "Velvet Lipstick", category: "makeup", price: 45, image: "images/products/makeup-02.jpg" },
-    { id: 11, name: "Luxury Mascara", category: "makeup", price: 55, image: "images/products/makeup-03.jpg" },
-    { id: 12, name: "Eyeshadow Palette", category: "makeup", price: 95, image: "images/products/makeup-04.jpg" },
+    { id: 11, name: "Eyeshadow Palette", category: "makeup", price: 55, image: "images/products/makeup-03.jpg" },
+    { id: 12, name: " Luxury Mascara", category: "makeup", price: 95, image: "images/products/makeup-04.jpg" },
     { id: 13, name: "Soft Blush", category: "makeup", price: 50, image: "images/products/makeup-05.jpg" },
     { id: 14, name: "Perfect Concealer", category: "makeup", price: 60, image: "images/products/makeup-06.jpg" },
     { id: 15, name: "Lip Gloss", category: "makeup", price: 40, image: "images/products/makeup-07.jpg" },
